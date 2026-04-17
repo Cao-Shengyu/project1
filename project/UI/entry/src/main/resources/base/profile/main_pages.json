@@ -1,0 +1,11 @@
+{
+  "src": [
+    "pages/Login",
+    "pages/Index",
+    "pages/DetailsPage",
+    "pages/ReservationInfoPage",
+    "pages/OrderListPage",
+    "pages/CategoryPage",
+    "pages/Pending"
+  ]
+}
